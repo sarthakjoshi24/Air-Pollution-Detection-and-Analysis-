@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Air Detection & Analysis | AirSafe</title>
+<style>
+  body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: url('image.jpg') center/cover no-repeat; color: #333; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 15px 40px; background: #b59000; color: white; }
+  nav a { margin-left: 20px; text-decoration: none; color: white; }
+  nav a:hover { color: #ffeb3b; }
+  .container { max-width: 800px; margin: 60px auto; background: rgba(255,255,224,0.9); padding: 30px; border-radius: 15px; }
+  h1 { text-align: center; color: #b59000; margin-bottom: 25px; }
+  form { display: flex; flex-direction: column; gap: 15px; }
+  label { font-weight: bold; }
+  input[type="number"], input[type="date"] { padding: 10px; border-radius: 5px; border: 1px solid #ccc; font-size: 16px; }
+  button { padding: 12px; background: #b59000; color: white; font-size: 18px; border: none; border-radius: 8px; cursor: pointer; }
+  button:hover { background: #ffeb3b; color: #333; }
+</style>
+</head>
+<body>
+
+<header>
+  <h2>AirSafe</h2>
+  <nav>
+    <a href="/">Home</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Air Detection & Analysis</h1>
+  <!-- POST method form -->
+  <form method="POST" action="/">
+    <label for="date">Date:</label>
+    <input type="date" id="date" name="date" required>
+
+    <label for="holidays_count">Holidays Count:</label>
+    <input type="number" id="holidays_count" name="holidays_count" required>
+
+    <label for="days">Day of the Week (1=Mon,...7=Sun):</label>
+    <input type="number" id="days" name="days" required>
+
+    <label for="pm25">PM2.5:</label>
+    <input type="number" step="0.01" id="pm25" name="pm25" required>
+
+    <label for="pm10">PM10:</label>
+    <input type="number" step="0.01" id="pm10" name="PM10" required>
+
+    <label for="no2">NO2:</label>
+    <input type="number" step="0.01" id="no2" name="NO2" required>
+
+    <label for="so2">SO2:</label>
+    <input type="number" step="0.01" id="so2" name="SO2" required>
+
+    <label for="co">CO:</label>
+    <input type="number" step="0.01" id="co" name="CO" required>
+
+    <label for="ozone">Ozone:</label>
+    <input type="number" step="0.01" id="ozone" name="Ozone" required>
+
+    <button type="submit">Predict AQI</button>
+  </form>
+</div>
+
+</body>
+</html>
